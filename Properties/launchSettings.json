@@ -1,0 +1,67 @@
+﻿{
+  "$schema": "http://json.schemastore.org/launchsettings.json",
+  "iisSettings": {
+    "windowsAuthentication": false,
+    "anonymousAuthentication": true,
+    "iisExpress": {
+<<<<<<< HEAD
+      "applicationUrl": "http://localhost:12016",
+      "sslPort": 44331
+=======
+<<<<<<< HEAD
+      "applicationUrl": "http://localhost:9626",
+      "sslPort": 44374
+=======
+      "applicationUrl": "http://localhost:12016",
+      "sslPort": 44331
+>>>>>>> 16cf41f (first commit)
+>>>>>>> af33b4f (replace project)
+    }
+  },
+  "profiles": {
+    "http": {
+      "commandName": "Project",
+      "dotnetRunMessages": true,
+      "launchBrowser": true,
+      "launchUrl": "swagger",
+<<<<<<< HEAD
+      "applicationUrl": "http://localhost:5177",
+=======
+<<<<<<< HEAD
+      "applicationUrl": "http://localhost:5145",
+=======
+      "applicationUrl": "http://localhost:5177",
+>>>>>>> 16cf41f (first commit)
+>>>>>>> af33b4f (replace project)
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      }
+    },
+    "https": {
+      "commandName": "Project",
+      "dotnetRunMessages": true,
+      "launchBrowser": true,
+      "launchUrl": "swagger",
+<<<<<<< HEAD
+      "applicationUrl": "https://localhost:7194;http://localhost:5177",
+=======
+<<<<<<< HEAD
+      "applicationUrl": "https://localhost:7287;http://localhost:5145",
+=======
+      "applicationUrl": "https://localhost:7194;http://localhost:5177",
+>>>>>>> 16cf41f (first commit)
+>>>>>>> af33b4f (replace project)
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      }
+    },
+    "IIS Express": {
+      "commandName": "IISExpress",
+      "launchBrowser": true,
+      "launchUrl": "swagger",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      }
+    }
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "format": 1,
+  "restore": {
+<<<<<<< HEAD
+    "D:\\Peyk\\Peyk\\Peyk.csproj": {}
+=======
+<<<<<<< HEAD
+    "D:\\_Peyk\\Peyk\\Peyk\\Peyk.csproj": {}
+>>>>>>> af33b4f (replace project)
+  },
+  "projects": {
+    "D:\\Peyk\\Peyk\\Peyk.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Peyk\\Peyk\\Peyk.csproj",
+        "projectName": "Peyk",
+        "projectPath": "D:\\Peyk\\Peyk\\Peyk.csproj",
+        "packagesPath": "C:\\Users\\Esmaeili\\.nuget\\packages\\",
+<<<<<<< HEAD
+        "outputPath": "D:\\Peyk\\Peyk\\obj\\",
+=======
+        "outputPath": "D:\\_Peyk\\Peyk\\Peyk\\obj\\",
+=======
+    "D:\\Peyk\\Peyk\\Peyk.csproj": {}
+  },
+  "projects": {
+    "D:\\Peyk\\Peyk\\Peyk.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Peyk\\Peyk\\Peyk.csproj",
+        "projectName": "Peyk",
+        "projectPath": "D:\\Peyk\\Peyk\\Peyk.csproj",
+        "packagesPath": "C:\\Users\\Esmaeili\\.nuget\\packages\\",
+        "outputPath": "D:\\Peyk\\Peyk\\obj\\",
+>>>>>>> 16cf41f (first commit)
+>>>>>>> af33b4f (replace project)
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Esmaeili\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+<<<<<<< HEAD
+          "https://api.nuget.org/v3/index.json": {},
+          "https://irannuget.arash.ac/": {}
+=======
+<<<<<<< HEAD
+          "https://api.nuget.org/v3/index.json": {}
+=======
+          "https://api.nuget.org/v3/index.json": {},
+          "https://irannuget.arash.ac/": {}
+>>>>>>> 16cf41f (first commit)
+>>>>>>> af33b4f (replace project)
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.200"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+          "dependencies": {
+            "AutoMapper": {
+              "target": "Package",
+              "version": "[16.1.1, )"
+            },
+            "Microsoft.AspNetCore.Authentication.JwtBearer": {
+              "target": "Package",
+              "version": "[8.0.16, )"
+            },
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[8.0.23, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "target": "Package",
+              "version": "[8.0.23, )"
+            },
+            "Microsoft.EntityFrameworkCore.sqlServer": {
+              "target": "Package",
+              "version": "[8.0.23, )"
+            },
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[6.6.2, )"
+            }
+          },
+=======
+>>>>>>> 16cf41f (first commit)
+>>>>>>> af33b4f (replace project)
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.200/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

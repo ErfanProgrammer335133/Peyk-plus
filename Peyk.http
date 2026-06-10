@@ -1,0 +1,14 @@
+<<<<<<< HEAD
+@Peyk_HostAddress = http://localhost:5177
+=======
+<<<<<<< HEAD
+@Peyk_HostAddress = http://localhost:5145
+=======
+@Peyk_HostAddress = http://localhost:5177
+>>>>>>> 16cf41f (first commit)
+>>>>>>> af33b4f (replace project)
+
+GET {{Peyk_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
